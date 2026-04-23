@@ -1,0 +1,67 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "aurixic",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--host"],
+      "port": 5173,
+      "cwd": "aurixic"
+    },
+    {
+      "name": "sunflower-kiosk",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["-y", "http-server", "-p", "3456", "-c-1"],
+      "port": 3456,
+      "cwd": "sunflower-kiosk"
+    },
+    {
+      "name": "sunflower-react",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--host", "--port", "5174"],
+      "port": 5174,
+      "cwd": "sunflower-kiosk-react"
+    },
+    {
+      "name": "document-studio",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["-y", "http-server", "-p", "3457", "-c-1"],
+      "port": 3457,
+      "cwd": "document-studio"
+    },
+    {
+      "name": "service-cargo",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 5175,
+      "cwd": "service-cargo"
+    },
+    {
+      "name": "service-cargo-sidecar",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["index.js"],
+      "port": 5176,
+      "cwd": "service-cargo/server"
+    },
+    {
+      "name": "japan-trip",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["-y", "http-server", "-p", "3458", "-c-1"],
+      "port": 3458,
+      "cwd": "japan-trip"
+    },
+    {
+      "name": "label-studio",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--host", "--port", "5177"],
+      "port": 5177,
+      "cwd": "label-studio"
+    },
+    {
+      "name": "blueprint-takeoffs",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["-y", "http-server", "-p", "3459", "-c-1"],
+      "port": 3459
+    }
+  ]
+}

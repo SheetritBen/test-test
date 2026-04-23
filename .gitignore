@@ -1,0 +1,35 @@
+# Workspace root contains Blueprint Takeoff source files alongside sibling
+# projects that each have their own repo. Exclude the siblings so this push
+# only includes the Blueprint Takeoff app itself.
+
+# Sibling projects (each pushed to their own repo)
+aurixic/
+document-studio/
+japan-trip/
+label-studio/
+service-cargo/
+sunflower-kiosk/
+sunflower-kiosk-react/
+
+# Dependencies and build artifacts
+node_modules/
+dist/
+build/
+.next/
+.vite/
+.cache/
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+config.js
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/settings.json
+Thumbs.db
+
+# Claude Code local state
+.claude/settings.local.json
